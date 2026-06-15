@@ -86,7 +86,8 @@ public final class NmsHealthUtil {
             ai.setBaseValue(health);
         }
         // Clamp per sicurezza nel caso il raiseCap non abbia funzionato
-        double clampedHealth = Math.min(health, le.getMaxHealth());
+        double maxHealth = ai != null ? ai.getValue() : health;
+        double clampedHealth = Math.min(health, maxHealth);
         le.setHealth(clampedHealth);
     }
 
