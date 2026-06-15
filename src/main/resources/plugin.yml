@@ -1,0 +1,18 @@
+name: WorldBoss
+version: 1.0.0
+author: Franchino961
+description: World Boss settimanale con leaderboard danno e PlaceholderAPI
+main: com.franchino961.worldboss.WorldBossPlugin
+api-version: 1.20
+depend: [MythicMobs, PlaceholderAPI]
+
+commands:
+  worldboss:
+    description: Gestione del World Boss
+    usage: /worldboss <spawn|reset|info|reload>
+    permission: worldboss.admin
+
+permissions:
+  worldboss.admin:
+    description: Accesso completo ai comandi WorldBoss
+    default: op

@@ -1,0 +1,31 @@
+boss:
+  # Nome interno del mob in MythicMobs (deve corrispondere esattamente al nome nel file .yml di MythicMobs)
+  mythicmobs-name: "WorldDragon"
+
+  # Punto di spawn
+  spawn:
+    world: "world"
+    x: 0.5
+    y: 64
+    z: 0.5
+
+  # Range massimo dal punto di spawn (in blocchi)
+  leash-range: 150
+
+  # Vita massima del boss (in HP interni, 2 HP = 1 cuore)
+  # Esempio: 100000 = 50.000 cuori
+  max-health: 100000
+
+# Reset settimanale
+reset:
+  # Giorno della settimana: MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY
+  day: MONDAY
+  # Ora del reset in formato HH:mm (timezone del server)
+  time: "00:00"
+  # Messaggio broadcast al momento del reset (supporta colori con &)
+  broadcast-message: "&c[WorldBoss] Il boss si è rigenerato! &7Tornate a combatterlo!"
+
+# Messaggi generali (supportano colori con &)
+messages:
+  boss-spawned: "&a[WorldBoss] Il boss è apparso nel mondo!"
+  boss-out-of-range: "&e[WorldBoss] Il boss sta tornando al suo territorio..."

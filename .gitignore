@@ -1,0 +1,77 @@
+# ── Maven ────────────────────────────────────────────────────────────────────
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ── Compiled output ───────────────────────────────────────────────────────────
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# ── IDEs — IntelliJ IDEA ──────────────────────────────────────────────────────
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# ── IDEs — Eclipse ────────────────────────────────────────────────────────────
+.classpath
+.project
+.settings/
+bin/
+
+# ── IDEs — VS Code ────────────────────────────────────────────────────────────
+.vscode/
+
+# ── IDEs — NetBeans ───────────────────────────────────────────────────────────
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# ── Sistema operativo ─────────────────────────────────────────────────────────
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ── Plugin runtime data (non versionare i file generati a runtime) ────────────
+# Questi file vengono creati dal server Minecraft e non devono stare su Git
+src/main/resources/data.yml
+plugins/WorldBoss/data.yml
+plugins/WorldBoss/README.md
+plugins/WorldBoss/PLACEHOLDERS.md
+
+# ── Log ───────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Patch e backup ────────────────────────────────────────────────────────────
+*.orig
+*.bak
+*.patch
+
+# ── Docs ──────────────────────────────────────────────────────────────────────
+Docs/*
+!README.*.md
+!CHANGELOG.*.md
+!assets/
